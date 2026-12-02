@@ -1,6 +1,6 @@
 <?php
 
-require_once dirname(__DIR__) . '/services/DomaineService.php';
+require_once dirname(__DIR__) . '/Services/DomaineService.php';
 
 class DomaineController
 {

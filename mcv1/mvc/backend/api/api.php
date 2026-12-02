@@ -1,7 +1,7 @@
 <?php
 
-require_once __DIR__ . '/Router.php';
-require_once dirname(__DIR__) . '/controllers/DomaineController.php';
+require_once dirname(__DIR__) . '/Router/Router.php';
+require_once dirname(__DIR__) . '/Controllers/DomaineController.php';
 
 $router = new Router();
 $controller = new DomaineController();

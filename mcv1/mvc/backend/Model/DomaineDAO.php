@@ -1,6 +1,6 @@
 <?php
 
-require_once dirname(__DIR__) . '/config/Database.php';
+require_once dirname(__DIR__) . '/Config/Database.php';
 
 class DomaineDAO
 {

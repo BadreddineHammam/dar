@@ -1,7 +1,7 @@
 <?php
 
-require_once dirname(__DIR__) . '/services/BaseService.php';
-require_once dirname(__DIR__) . '/models/Domaine.php';
+require_once __DIR__ . '/BaseService.php';
+require_once dirname(__DIR__) . '/Model/Domaine.php';
 
 class DomaineService extends BaseService 
 {

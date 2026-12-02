@@ -4,7 +4,7 @@ const btnAjouter=document.getElementById("btn-show-form")
 const btnAnnuler=document.getElementById("btn-cancel-form")
 const tbody=document.getElementById("table-domaines-body")
 const btnEnregister=document.getElementById("enregister")
-const api="http://localhost:8000/backend/api/api.php/domaines"
+const api="../backend/API/api.php/domaines"
 
 
 function Loading(isloading){
